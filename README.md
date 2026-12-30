@@ -8,6 +8,8 @@ We make trading software for MetaTrader 5 and TradingView, and the free tools yo
 - [Tools for traders](https://joshautomated.com/tools): lot size, drawdown, spread, tester settings, code checkers and more
 - [Printable charts](https://joshautomated.com/charts): gold lot sizes, MetaTrader 5 shortcuts, recovering from a drawdown
 - [The backtest toaster](https://joshautomated.com/roast): drop in any MetaTrader 5 report and see what burns
+- [The crash test hall](https://joshautomated.com/crash-test): free robots over the same six years of gold, and the day each one crashed. The table: [mt5-expert-advisors-crash-test](https://github.com/joshautomated/mt5-expert-advisors-crash-test)
+- [Test the brain of our bot](https://joshautomated.com/practice): one file for a gold chart in MetaTrader 5. It reads up to three years of your own broker's prices and shows what the brain would have done, the losers included. It places no trades. No sign-up
 
 **For people who write robots**
 
@@ -17,9 +19,13 @@ We make trading software for MetaTrader 5 and TradingView, and the free tools yo
 - [ta-for-mql5](https://github.com/joshautomated/ta-for-mql5): the indicator functions of TradingView, in MQL5
 - [mt5-report-parser](https://github.com/joshautomated/mt5-report-parser): reads a backtest report
 
+**For your MetaTrader 5 chart, open source**
+
+- [mt5-lot-size-calculator](https://github.com/joshautomated/mt5-lot-size-calculator): drag the stop, read the lots
+- [mt5-bar-replay](https://github.com/joshautomated/mt5-bar-replay): plays the past again, bar by bar
+
 **Free with an account**
 
-- [Test the brain of our bot](https://joshautomated.com/practice): one file for a gold chart in MetaTrader 5. It reads up to three years of your own broker's prices and shows what the brain would have done, the losers included. It places no trades. No card
 - [JOSH Connect](https://joshautomated.com/connect): a web address that places orders in your own MetaTrader 5, for people who write their own programs
 
 [joshautomated.com](https://joshautomated.com)
