@@ -19,10 +19,12 @@ We make trading software for MetaTrader 5 and TradingView, and the free tools yo
 - [ta-for-mql5](https://github.com/joshautomated/ta-for-mql5): the indicator functions of TradingView, in MQL5
 - [mt5-report-parser](https://github.com/joshautomated/mt5-report-parser): reads a backtest report
 
-**For your MetaTrader 5 chart, open source**
+**For your MetaTrader 5 chart**
 
-- [mt5-lot-size-calculator](https://github.com/joshautomated/mt5-lot-size-calculator): drag the stop, read the lots
-- [mt5-bar-replay](https://github.com/joshautomated/mt5-bar-replay): plays the past again, bar by bar
+- [mt5-bar-replay](https://github.com/joshautomated/mt5-bar-replay): plays the past again, bar by bar. The free edition replays the last thirty days
+- [mt5-lot-size-calculator](https://github.com/joshautomated/mt5-lot-size-calculator): drag the stop, read the lots. Open source
+
+[![JOSH Replay, bar replay for MetaTrader 5](media/replay.jpg)](https://joshautomated.com/replay?via=gh)
 
 **Free with an account**
 
